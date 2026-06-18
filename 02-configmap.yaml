@@ -1,0 +1,10 @@
+apiVersion: v1
+kind: ConfigMap
+metadata:
+  name: echo-server-config
+  namespace: student-demo
+data:
+  APP_NAME: Student Echo Server
+  APP_ENV: classroom
+  WELCOME_MESSAGE: Hello from Kubernetes ConfigMap
+
